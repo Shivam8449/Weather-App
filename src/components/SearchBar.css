@@ -1,0 +1,147 @@
+.search-bar {
+  margin-bottom: 2rem;
+  padding: 0 1rem;
+}
+
+.search-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.search-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+}
+
+.search-input {
+  flex: 1;
+  padding: 1rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+  background: white;
+  min-height: 56px;
+}
+
+.search-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.search-button {
+  padding: 1rem 1.5rem;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  min-height: 56px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.search-button:hover {
+  background-color: #2563eb;
+  transform: translateY(-1px);
+}
+
+.location-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  background-color: #10b981;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  min-height: 56px;
+  font-weight: 600;
+}
+
+.location-button:hover:not(:disabled) {
+  background-color: #059669;
+  transform: translateY(-1px);
+}
+
+.location-button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+  opacity: 0.6;
+}
+
+.location-icon {
+  flex-shrink: 0;
+}
+
+/* Tablet Styles */
+@media (min-width: 480px) {
+  .search-form {
+    flex-direction: row;
+  }
+  
+  .search-input {
+    font-size: 1.05rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .search-controls {
+    flex-direction: row;
+    align-items: stretch;
+    max-width: 700px;
+  }
+  
+  .search-form {
+    flex: 1;
+  }
+  
+  .location-button {
+    width: auto;
+    min-width: 200px;
+    font-size: 1.05rem;
+  }
+  
+  .search-bar {
+    padding: 0;
+  }
+}
+
+@media (min-width: 1024px) {
+  .search-controls {
+    max-width: 800px;
+  }
+  
+  .location-button {
+    min-width: 220px;
+  }
+}
+
+/* Large mobile devices in landscape */
+@media (max-height: 500px) and (orientation: landscape) {
+  .search-bar {
+    margin-bottom: 1rem;
+  }
+  
+  .search-input,
+  .search-button,
+  .location-button {
+    min-height: 48px;
+    padding: 0.75rem 1rem;
+  }
+}

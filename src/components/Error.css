@@ -1,0 +1,64 @@
+.error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 16px;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  text-align: center;
+  margin: 1.5rem 0;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.error-icon {
+  font-size: clamp(2rem, 6vw, 3rem);
+  margin-bottom: 1rem;
+}
+
+.error h3 {
+  color: #dc2626;
+  margin: 0 0 1rem 0;
+  font-size: clamp(1.25rem, 3vw, 1.5rem);
+  font-weight: 600;
+}
+
+.error p {
+  color: #7f1d1d;
+  margin: 0 0 1.5rem 0;
+  line-height: 1.5;
+  font-size: clamp(0.95rem, 2vw, 1.1rem);
+}
+
+.retry-button {
+  padding: 0.875rem 1.75rem;
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  min-width: 120px;
+}
+
+.retry-button:hover {
+  background-color: #b91c1c;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 480px) {
+  .error {
+    margin: 1rem 0;
+    padding: 1.25rem;
+  }
+  
+  .retry-button {
+    width: 100%;
+    max-width: 200px;
+  }
+}
+
+@media (min-width: 768px) {
+  .error {
+    margin: 2rem 0;
+  }
+}

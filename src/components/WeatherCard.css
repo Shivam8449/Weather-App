@@ -1,0 +1,120 @@
+.weather-card {
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 160px;
+  justify-content: center;
+}
+
+.weather-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.card-day {
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 0.25rem;
+}
+
+.card-icon {
+  width: clamp(45px, 10vw, 60px);
+  height: clamp(45px, 10vw, 60px);
+  margin: 0.25rem 0;
+}
+
+.card-temps {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 0.25rem 0;
+  align-items: center;
+}
+
+.card-temp-high {
+  font-weight: 700;
+  color: #1f2937;
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+}
+
+.card-temp-low {
+  color: #6b7280;
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+}
+
+.card-desc {
+  font-size: clamp(0.8rem, 1.8vw, 0.95rem);
+  color: #6b7280;
+  text-transform: capitalize;
+  line-height: 1.3;
+}
+
+/* Small mobile adjustments */
+@media (max-width: 359px) {
+  .weather-card {
+    padding: 0.75rem;
+    min-height: 140px;
+    gap: 0.25rem;
+  }
+  
+  .card-temps {
+    gap: 0.5rem;
+  }
+}
+
+/* Tablet adjustments */
+@media (min-width: 768px) {
+  .weather-card {
+    padding: 1.25rem;
+    min-height: 180px;
+    gap: 0.75rem;
+  }
+  
+  .card-day {
+    font-size: 1.1rem;
+  }
+  
+  .card-temp-high {
+    font-size: 1.2rem;
+  }
+  
+  .card-temp-low {
+    font-size: 1.1rem;
+  }
+  
+  .card-desc {
+    font-size: 0.95rem;
+  }
+}
+
+/* Large screen adjustments */
+@media (min-width: 1024px) {
+  .weather-card {
+    padding: 1.5rem;
+    min-height: 200px;
+    gap: 1rem;
+  }
+}
+
+/* Landscape mobile adjustments */
+@media (max-height: 500px) and (orientation: landscape) {
+  .weather-card {
+    min-height: 140px;
+    padding: 0.75rem;
+    gap: 0.25rem;
+  }
+  
+  .card-icon {
+    width: 40px;
+    height: 40px;
+  }
+}

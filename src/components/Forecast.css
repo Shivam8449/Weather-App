@@ -1,0 +1,93 @@
+.forecast {
+  background: white;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.forecast-title {
+  font-size: clamp(1.25rem, 3vw, 1.75rem);
+  color: #1f2937;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-weight: 700;
+}
+
+.forecast-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+
+/* Mobile-first: Single column for very small screens */
+@media (max-width: 359px) {
+  .forecast-list {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+}
+
+/* Small phones */
+@media (min-width: 360px) and (max-width: 479px) {
+  .forecast-list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+  }
+}
+
+/* Tablets and larger phones */
+@media (min-width: 480px) and (max-width: 767px) {
+  .forecast-list {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+}
+
+/* Desktop and larger tablets */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .forecast-list {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+  }
+  
+  .forecast {
+    padding: 2rem;
+  }
+}
+
+/* Large screens */
+@media (min-width: 1024px) {
+  .forecast-list {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1.5rem;
+  }
+  
+  .forecast {
+    padding: 2.5rem;
+  }
+}
+
+/* Extra large screens */
+@media (min-width: 1280px) {
+  .forecast-list {
+    gap: 2rem;
+  }
+  
+  .forecast {
+    padding: 3rem;
+  }
+}
+
+/* Landscape orientation for mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+  .forecast {
+    padding: 1rem;
+  }
+  
+  .forecast-list {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 0.75rem;
+  }
+}
